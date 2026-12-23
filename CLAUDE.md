@@ -74,7 +74,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - 2026-10-28: Pivot-Setup (PV) im Skill (references/pivot-setup.md, scripts/pivots.py): tägliche OANDA-Floor-Pivots jeden Morgen, nur Pivots mit Konfluenz zu seinen Zonen werden Optionen; Push → Rücklauf mit Sweep → Engulfing 15 Min. + SMT; Teilgewinne 1/3 bei 1R/2R/Endziel ≥ 3R als drei IQ-Orders; Nachlegen und News-Trading aus dem Video nicht übernommen
 - 2026-12-23: Sehr dunkle, stimmungsvolle Fotos: Schatten nur schwach anheben, sonst wird die schwarze Wand grau und das Bild flau; Bildlook erhalten
 - 2026-12-23: Hochskalieren/Schärfen nur an echten Kanten (Gradientenmaske); ganzflächige Rückprojektion/Entfaltung macht glatte Haut fleckig wie gemalt; geschätzte Bewegungs-Kernel nur bei deutlich messbarer Richtung, sonst Wellenmuster
-- 2026-12-23: Bart verdichten: beim anschließenden Schärfen den Bart schonen und keine kühle Schatten-Tönung auf Bart/Haut (sonst kratzig und grau statt warm)
+- 2026-12-23: Bart verdichten ohne gemalte Härchen (Striche wirkten unnatürlich, Nutzer): nur eigene Barthaare ca. −10 % plus Hautlücken im dichten Bart leicht zum lokalen Mittel ziehen; Bart beim Schärfen/Hochskalieren ganz aussparen, keine kühle Schatten-Tönung auf Bart/Haut (ersetzt die Strich-Methode vom 21.10. für Selfies)
 
 ## Offene Themen
 <!-- Format: - [ ] Thema (seit YYYY-MM-DD) -->
@@ -111,7 +111,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - [ ] Regeln von IQ Capital zu News-Trading und Halten über Notenbank-Termine prüfen (Nutzer)
 - [ ] Gym-Spiegelfoto mit Atletica-Scheiben (Arme +3 px, Bauch/Brust/Hüfte-Relief, Originalformat, Story 9:16, Feed 4:5): Rückmeldung abwarten (seit 2026-12-23, Details in notes/2026-12-23.md)
 - [ ] Profil-Foto Bart dichter (Haare −13 % + feine Striche) und Heizkörper-Foto Arm breiter (Oberarm je Seite bis 7 px), je Originalformat, Feed 4:5, Story 9:16; Runde 2 mit Kamera-Look (Blitz aus den Augen, Bewegungsunschärfe teils entfaltet, Arm auf dem Profilfoto kräftiger), Runde 3 hochauflösend 2-fach: Rückmeldung abwarten (seit 2026-12-23)
-- [ ] Drei Selfies (Bart voller, Kamera-Look, 2-fach), Empfehlung Selfie 3: Rückmeldung abwarten (seit 2026-12-23)
+- [ ] Drei Selfies (Bart voller, Kamera-Look, 2-fach), Empfehlung Selfie 3; Bart dort auf Kritik neu ohne Härchen (selfie3_neu): Rückmeldung abwarten (seit 2026-12-23)
 
 ## Laufende Themen
 <!-- Themen der letzten Tage, die du mir nennst, kommen hierher -->
