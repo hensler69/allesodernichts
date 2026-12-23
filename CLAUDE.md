@@ -72,6 +72,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - 2026-10-28: Screenshot-Protokoll (references/screenshot-protokoll.md): Morgen-Paket 08:30–09:00 (Daily mit Kopfzeile, 1H 3–5 Tage, 30 Min. mit Zonen, GBPUSD 15 Min., IQ-Kopfleiste), danach Bilder nur bei Ereignissen in fester Reihenfolge
 - 2026-10-28: Begrüßung: Auf „Guten Morgen“/„Guten Tag“ mit „Guten Tag, Manuel“ antworten und sagen, welche Screenshots er jetzt schicken soll (Uhrzeit, Termine, Marktlage)
 - 2026-10-28: Pivot-Setup (PV) im Skill (references/pivot-setup.md, scripts/pivots.py): tägliche OANDA-Floor-Pivots jeden Morgen, nur Pivots mit Konfluenz zu seinen Zonen werden Optionen; Push → Rücklauf mit Sweep → Engulfing 15 Min. + SMT; Teilgewinne 1/3 bei 1R/2R/Endziel ≥ 3R als drei IQ-Orders; Nachlegen und News-Trading aus dem Video nicht übernommen
+- 2026-12-23: Sehr dunkle, stimmungsvolle Fotos: Schatten nur schwach anheben, sonst wird die schwarze Wand grau und das Bild flau; Bildlook erhalten
 
 ## Offene Themen
 <!-- Format: - [ ] Thema (seit YYYY-MM-DD) -->
@@ -106,6 +107,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - [ ] Tinder-Bild (Ausschnitt tiefer, Jacke verlängert, Schultern breiter, Reißverschluss-Streifen abgedunkelt): tinder_final_v2.jpg geliefert, Rückmeldung abwarten (seit 2026-11-13)
 - [ ] TTrades Scalping Model: Backtest-Training starten (Stufe 1, 10 H1-Fälle); offen: Transkript oder Aufnahmen der 4 Video-Beispiele (1:49–14:18) für Stop-Variante, Einstiegsart, C3-Fall, Uhrzeiten; prüfen, ob sein TradingView-Paket 1-Min.-Replay hat; offen, auf welchem Futures-Konto/bei welcher Firma er MNQ handeln will; Alltra geprüft (MNQ CME, 1m–1D, UTC−4 = NY-Zeit); erster Fall 12.10.2026 ab 08:00 NY gestartet (seit 2026-11-25)
 - [ ] Regeln von IQ Capital zu News-Trading und Halten über Notenbank-Termine prüfen (Nutzer)
+- [ ] Gym-Spiegelfoto mit Atletica-Scheiben (Arme +3 px, Bauch/Brust/Hüfte-Relief, Originalformat, Story 9:16, Feed 4:5): Rückmeldung abwarten (seit 2026-12-23, Details in notes/2026-12-23.md)
 
 ## Laufende Themen
 <!-- Themen der letzten Tage, die du mir nennst, kommen hierher -->
