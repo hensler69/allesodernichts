@@ -108,6 +108,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - [ ] TTrades Scalping Model: Backtest-Training starten (Stufe 1, 10 H1-Fälle); offen: Transkript oder Aufnahmen der 4 Video-Beispiele (1:49–14:18) für Stop-Variante, Einstiegsart, C3-Fall, Uhrzeiten; prüfen, ob sein TradingView-Paket 1-Min.-Replay hat; offen, auf welchem Futures-Konto/bei welcher Firma er MNQ handeln will; Alltra geprüft (MNQ CME, 1m–1D, UTC−4 = NY-Zeit); erster Fall 12.10.2026 ab 08:00 NY gestartet (seit 2026-11-25)
 - [ ] Regeln von IQ Capital zu News-Trading und Halten über Notenbank-Termine prüfen (Nutzer)
 - [ ] Gym-Spiegelfoto mit Atletica-Scheiben (Arme +3 px, Bauch/Brust/Hüfte-Relief, Originalformat, Story 9:16, Feed 4:5): Rückmeldung abwarten (seit 2026-12-23, Details in notes/2026-12-23.md)
+- [ ] Profil-Foto Bart dichter (Haare −13 % + feine Striche) und Heizkörper-Foto Arm breiter (Oberarm je Seite bis 7 px), je Originalformat, Feed 4:5, Story 9:16: Rückmeldung abwarten (seit 2026-12-23)
 
 ## Laufende Themen
 <!-- Themen der letzten Tage, die du mir nennst, kommen hierher -->
