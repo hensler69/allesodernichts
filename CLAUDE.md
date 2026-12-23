@@ -73,6 +73,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - 2026-10-28: Begrüßung: Auf „Guten Morgen“/„Guten Tag“ mit „Guten Tag, Manuel“ antworten und sagen, welche Screenshots er jetzt schicken soll (Uhrzeit, Termine, Marktlage)
 - 2026-10-28: Pivot-Setup (PV) im Skill (references/pivot-setup.md, scripts/pivots.py): tägliche OANDA-Floor-Pivots jeden Morgen, nur Pivots mit Konfluenz zu seinen Zonen werden Optionen; Push → Rücklauf mit Sweep → Engulfing 15 Min. + SMT; Teilgewinne 1/3 bei 1R/2R/Endziel ≥ 3R als drei IQ-Orders; Nachlegen und News-Trading aus dem Video nicht übernommen
 - 2026-12-23: Sehr dunkle, stimmungsvolle Fotos: Schatten nur schwach anheben, sonst wird die schwarze Wand grau und das Bild flau; Bildlook erhalten
+- 2026-12-23: Hochskalieren/Schärfen nur an echten Kanten (Gradientenmaske); ganzflächige Rückprojektion/Entfaltung macht glatte Haut fleckig wie gemalt; geschätzte Bewegungs-Kernel nur bei deutlich messbarer Richtung, sonst Wellenmuster
 
 ## Offene Themen
 <!-- Format: - [ ] Thema (seit YYYY-MM-DD) -->
@@ -108,7 +109,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - [ ] TTrades Scalping Model: Backtest-Training starten (Stufe 1, 10 H1-Fälle); offen: Transkript oder Aufnahmen der 4 Video-Beispiele (1:49–14:18) für Stop-Variante, Einstiegsart, C3-Fall, Uhrzeiten; prüfen, ob sein TradingView-Paket 1-Min.-Replay hat; offen, auf welchem Futures-Konto/bei welcher Firma er MNQ handeln will; Alltra geprüft (MNQ CME, 1m–1D, UTC−4 = NY-Zeit); erster Fall 12.10.2026 ab 08:00 NY gestartet (seit 2026-11-25)
 - [ ] Regeln von IQ Capital zu News-Trading und Halten über Notenbank-Termine prüfen (Nutzer)
 - [ ] Gym-Spiegelfoto mit Atletica-Scheiben (Arme +3 px, Bauch/Brust/Hüfte-Relief, Originalformat, Story 9:16, Feed 4:5): Rückmeldung abwarten (seit 2026-12-23, Details in notes/2026-12-23.md)
-- [ ] Profil-Foto Bart dichter (Haare −13 % + feine Striche) und Heizkörper-Foto Arm breiter (Oberarm je Seite bis 7 px), je Originalformat, Feed 4:5, Story 9:16; Runde 2 mit Kamera-Look (Blitz aus den Augen, Bewegungsunschärfe teils entfaltet, Arm auf dem Profilfoto kräftiger): Rückmeldung abwarten (seit 2026-12-23)
+- [ ] Profil-Foto Bart dichter (Haare −13 % + feine Striche) und Heizkörper-Foto Arm breiter (Oberarm je Seite bis 7 px), je Originalformat, Feed 4:5, Story 9:16; Runde 2 mit Kamera-Look (Blitz aus den Augen, Bewegungsunschärfe teils entfaltet, Arm auf dem Profilfoto kräftiger), Runde 3 hochauflösend 2-fach: Rückmeldung abwarten (seit 2026-12-23)
 
 ## Laufende Themen
 <!-- Themen der letzten Tage, die du mir nennst, kommen hierher -->
