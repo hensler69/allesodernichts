@@ -112,6 +112,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - [ ] Gym-Spiegelfoto mit Atletica-Scheiben (Arme +3 px, Bauch/Brust/Hüfte-Relief, Originalformat, Story 9:16, Feed 4:5): Rückmeldung abwarten (seit 2026-12-23, Details in notes/2026-12-23.md)
 - [ ] Profil-Foto Bart dichter (Haare −13 % + feine Striche) und Heizkörper-Foto Arm breiter (Oberarm je Seite bis 7 px), je Originalformat, Feed 4:5, Story 9:16; Runde 2 mit Kamera-Look (Blitz aus den Augen, Bewegungsunschärfe teils entfaltet, Arm auf dem Profilfoto kräftiger), Runde 3 hochauflösend 2-fach: Rückmeldung abwarten (seit 2026-12-23)
 - [ ] Drei Selfies (Bart voller, Kamera-Look, 2-fach), Empfehlung Selfie 3; Bart dort auf Kritik neu ohne Härchen (selfie3_neu): Rückmeldung abwarten (seit 2026-12-23)
+- [ ] Heizkörper-Foto im Stehen (Arm ca. 10 % breiter, leichte Licht-Formgebung), Originalformat, Feed 4:5, Story 9:16: Rückmeldung abwarten (seit 2026-12-23)
 
 ## Laufende Themen
 <!-- Themen der letzten Tage, die du mir nennst, kommen hierher -->
