@@ -75,7 +75,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - 2026-12-23: Sehr dunkle, stimmungsvolle Fotos: Schatten nur schwach anheben, sonst wird die schwarze Wand grau und das Bild flau; Bildlook erhalten
 - 2026-12-23: Hochskalieren/Schärfen nur an echten Kanten (Gradientenmaske); ganzflächige Rückprojektion/Entfaltung macht glatte Haut fleckig wie gemalt; geschätzte Bewegungs-Kernel nur bei deutlich messbarer Richtung, sonst Wellenmuster
 - 2026-12-23: Bart verdichten ohne gemalte Härchen (Striche wirkten unnatürlich, Nutzer): nur eigene Barthaare ca. −10 % plus Hautlücken im dichten Bart leicht zum lokalen Mittel ziehen; Bart beim Schärfen/Hochskalieren ganz aussparen, keine kühle Schatten-Tönung auf Bart/Haut (ersetzt die Strich-Methode vom 21.10. für Selfies)
-- 2026-12-31: Auge schmaler: Oberlid/Unterlid als Ebene über die unveränderte Iris verschieben (Mitte am stärksten, 0 an den Augenwinkeln), nicht das Auge stauchen (Iris bliebe sonst oval); Ziel an der Lidspalte des anderen Auges messen, fernes Auge etwas offener lassen
+- 2026-12-31: Auge schmaler: Oberlid/Unterlid als Ebene über die unveränderte Iris verschieben (Mitte am stärksten, 0 an den Augenwinkeln), nicht das Auge stauchen (Iris bliebe sonst oval); Ziel an der Lidspalte des anderen Auges messen; Unterkante der Wimpernkante per Helligkeitsprofil messen und Lidkante samt Wimpern starr verschieben (sonst heller Hautrand auf der Iris, wirkte unnatürlich), feiner Lid-Schatten auf der Iris, Lichtreflexe nicht anschneiden
 
 ## Offene Themen
 <!-- Format: - [ ] Thema (seit YYYY-MM-DD) -->
@@ -114,7 +114,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - [ ] Profil-Foto Bart dichter (Haare −13 % + feine Striche) und Heizkörper-Foto Arm breiter (Oberarm je Seite bis 7 px), je Originalformat, Feed 4:5, Story 9:16; Runde 2 mit Kamera-Look (Blitz aus den Augen, Bewegungsunschärfe teils entfaltet, Arm auf dem Profilfoto kräftiger), Runde 3 hochauflösend 2-fach: Rückmeldung abwarten (seit 2026-12-23)
 - [ ] Drei Selfies (Bart voller, Kamera-Look, 2-fach), Empfehlung Selfie 3; Bart dort auf Kritik neu ohne Härchen (selfie3_neu): Rückmeldung abwarten (seit 2026-12-23)
 - [ ] Heizkörper-Foto im Stehen (Arm ca. 10 % breiter, leichte Licht-Formgebung), Originalformat, Feed 4:5, Story 9:16: Rückmeldung abwarten (seit 2026-12-23)
-- [ ] Selfie rechtes Auge schmaler (Lidspalte 39 → 29 px), Originalformat, Feed 4:5, Story 9:16: Rückmeldung abwarten (seit 2026-12-31)
+- [ ] Selfie rechtes Auge schmaler, auf Kritik neu (Lidkante intakt, Lidspalte 32 → 25 px wie links, auge_neu_*), Originalformat, Feed 4:5, Story 9:16: Rückmeldung abwarten (seit 2026-12-31)
 
 ## Laufende Themen
 <!-- Themen der letzten Tage, die du mir nennst, kommen hierher -->
