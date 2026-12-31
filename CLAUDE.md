@@ -77,6 +77,7 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - 2026-12-23: Bart verdichten ohne gemalte Härchen (Striche wirkten unnatürlich, Nutzer): nur eigene Barthaare ca. −10 % plus Hautlücken im dichten Bart leicht zum lokalen Mittel ziehen; Bart beim Schärfen/Hochskalieren ganz aussparen, keine kühle Schatten-Tönung auf Bart/Haut (ersetzt die Strich-Methode vom 21.10. für Selfies)
 - 2026-12-31: Auge schmaler: Oberlid/Unterlid als Ebene über die unveränderte Iris verschieben (Mitte am stärksten, 0 an den Augenwinkeln), nicht das Auge stauchen (Iris bliebe sonst oval); Ziel an der Lidspalte des anderen Auges messen; Unterkante der Wimpernkante per Helligkeitsprofil messen und Lidkante samt Wimpern starr verschieben (sonst heller Hautrand auf der Iris, wirkte unnatürlich), feiner Lid-Schatten auf der Iris, Lichtreflexe nicht anschneiden
 - 2026-12-31: Frontal-Selfies mit angeschnittener Schulter: freie Schulterkante gegen die Wand nach außen (Beginn unter Türrahmen/Kanten), angeschnittene Seite nur Schulterlinie senkrecht anheben; Tinder-Fassung zusätzlich in voller Auflösung 4:5 (1440×1800) liefern, Schärfe dort ca. ×1,3 an Kanten, Bart gedrosselt
+- 2026-12-31: Armkante unter einem Saum (Tanktop-Armloch) mit breitem Gauß außen (ca. 30 px) verschieben, damit der Saum mitwandert statt gestaucht zu werden; Story 9:16 weglassen, wenn sie Arme anschneiden würde, und das sagen
 
 ## Offene Themen
 <!-- Format: - [ ] Thema (seit YYYY-MM-DD) -->
@@ -116,7 +117,8 @@ Hier steht, woran wir arbeiten und was entschieden wurde.
 - [ ] Drei Selfies (Bart voller, Kamera-Look, 2-fach), Empfehlung Selfie 3; Bart dort auf Kritik neu ohne Härchen (selfie3_neu): Rückmeldung abwarten (seit 2026-12-23)
 - [ ] Heizkörper-Foto im Stehen (Arm ca. 10 % breiter, leichte Licht-Formgebung), Originalformat, Feed 4:5, Story 9:16: Rückmeldung abwarten (seit 2026-12-23)
 - [ ] Selfie rechtes Auge schmaler, auf Kritik neu (Lidkante intakt, Lidspalte 32 → 25 px wie links, auge_neu_*), Originalformat, Feed 4:5, Story 9:16: Rückmeldung abwarten (seit 2026-12-31)
-- [ ] Selfie Tinder-Fassung (Schulter rechts bis 20 px, links Schulterlinie +14 px, Schärfe ×1,3 an Kanten, tinder_*): Rückmeldung abwarten; prüfen, ob er ein anderes Foto meinte (seit 2026-12-31)
+- [x] Selfie Tinder-Fassung (tinder_*): er meinte ein anderes Foto, das Tanktop-Spiegelselfie (2026-12-31)
+- [ ] Tanktop-Spiegelselfie für Tinder (Arm links bis 9 px, Schulterkappe 7 px, rechts Armkante 6 px, Schärfe ×1,25, tank_*): Rückmeldung abwarten (seit 2026-12-31)
 
 ## Laufende Themen
 <!-- Themen der letzten Tage, die du mir nennst, kommen hierher -->
